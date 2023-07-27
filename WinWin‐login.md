@@ -88,6 +88,26 @@ public class MainController {
 </div>
 </details>
 
+#### 📸 view
+<details>
+<summary>Image</summary>
+<div markdown="1">
+
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/044390e0-27a7-47ce-ad9b-254531e165db" width="300px"/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/2e249fc9-a0d5-40cd-a8f9-9cc3ed0c406f" width="353px"/>
+
+
+</div>
+</details>
+
+***
+
+### ✔️아이디 찾기
+
+- 로그인 시 Ajax를 사용하여 비동기 방식으로 DB에 저장된 ID와 PW를 가져와
+사용자가 입력한 값과 비교해서 값이 일치할 때 로그인 허용
+- 로그인 성공 시 Session 생성 및 메인 페이지로 이동
+
 
 
 
