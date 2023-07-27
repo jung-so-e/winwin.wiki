@@ -75,7 +75,7 @@ public class MainController {
 <summary>UserMapper</summary>
 <div markdown="1">
 
-```
+```sql
     
 <select id="login" resultType="long">
  SELECT USER_NUMBER, USER_WING
