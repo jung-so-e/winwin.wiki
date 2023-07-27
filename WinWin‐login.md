@@ -8,7 +8,7 @@
 
 #### 🖥️ code
 <details>
-<summary>UserController</summary>
+<summary>UserController.java</summary>
 <div markdown="1">
 
 ```java
@@ -54,7 +54,7 @@ public class MainController {
 </details>
 
 <details>
-<summary>UserService</summary>
+<summary>UserService.java</summary>
 <div markdown="1">
 
 ```java
@@ -72,7 +72,7 @@ public class MainController {
 </details>
 
 <details>
-<summary>UserMapper</summary>
+<summary>UserMapper.java</summary>
 <div markdown="1">
 
 ```sql
