@@ -72,7 +72,7 @@ public class MainController {
 </details>
 
 <details>
-<summary>UserMapper.java</summary>
+<summary>UserMapper.xml</summary>
 <div markdown="1">
 
 ```sql
