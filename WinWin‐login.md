@@ -109,16 +109,8 @@ public class MainController {
 #### 🖥️ code
 
 <details>
-<summary>UserMapper.xml</summary>
+<summary>UserRestController.java</summary>
 <div markdown="1">
-
-```sql
-    
-<select id="login" resultType="long">
- SELECT USER_NUMBER, USER_WING
- FROM WW_USER
- WHERE USER_ID = #{userId} AND USER_PASSWORD = #{userPassword}
-</select>
 
 ```java
     @PostMapping("/findId")
