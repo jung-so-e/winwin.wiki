@@ -104,12 +104,47 @@ public class MainController {
 
 ### ✔️아이디 찾기
 
-- 로그인 시 Ajax를 사용하여 비동기 방식으로 DB에 저장된 ID와 PW를 가져와
-사용자가 입력한 값과 비교해서 값이 일치할 때 로그인 허용
-- 로그인 성공 시 Session 생성 및 메인 페이지로 이동
+- 회원 가입할 때 작성한 이름과 이메일을 DB에서 가져온 후 사용자가 입력한 값과 비교해 
 
+#### 🖥️ code
 
+<details>
+<summary>UserMapper.xml</summary>
+<div markdown="1">
 
+```sql
+    
+<select id="login" resultType="long">
+ SELECT USER_NUMBER, USER_WING
+ FROM WW_USER
+ WHERE USER_ID = #{userId} AND USER_PASSWORD = #{userPassword}
+</select>
 
+```java
+    @PostMapping("/findId")
+    public String findId(String authNumber, String userName, String phoneNumber, HttpServletRequest req){
+        String sessionNumber = (String)req.getSession().getAttribute("authNumber");
+        req.getSession().setMaxInactiveInterval(3*60);
+        String userId = "일치하는 회원 정보가 없습니다.";
+
+        System.out.println("authNumber : " + authNumber);
+        System.out.println("sessionNumber : " + sessionNumber );
+        System.out.println(userName);
+        System.out.println(phoneNumber);
+
+        UserDto userDto = new UserDto();
+        userDto.setUserName(userName);
+        userDto.setUserPhoneNumber(phoneNumber);
+
+        if(authNumber.equals(sessionNumber)){
+            userId = smsService.findID(userDto);
+        }
+
+        return userId;
+    }
+```
+
+</div>
+</details>
 
 
