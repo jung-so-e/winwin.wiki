@@ -278,15 +278,24 @@ public class MainController {
 <summary>Image</summary>
 <div markdown="1">
 
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/7409fbbc-f5c9-41b5-8b24-d922249b1944" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/663156f4-9a40-4592-a088-7c4ef5edadaa" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/da9495b3-0b29-42cd-a722-921a9fd09178" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/bc513c3d-d23f-4303-8c73-21f1cc6381ef" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/26acc3cb-4ed5-4187-80a6-d76e5e8bb80b" width="300px"/>
-// 멘티로 가입시 여기서 회원가입 완료
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/48aa4012-751b-47ac-9c74-d7c4027d600a" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/0c19346e-e89a-423c-a72a-bbc217e76c8d" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/0f8b6195-a271-4a09-bd2a-e277baacd2d6" width="300px"/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/7409fbbc-f5c9-41b5-8b24-d922249b1944" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/663156f4-9a40-4592-a088-7c4ef5edadaa" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/da9495b3-0b29-42cd-a722-921a9fd09178" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/bc513c3d-d23f-4303-8c73-21f1cc6381ef" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/26acc3cb-4ed5-4187-80a6-d76e5e8bb80b" width="300px" />
+// 멘티로 가입시 여기서 회원가입 완료 <br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/48aa4012-751b-47ac-9c74-d7c4027d600a" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/0c19346e-e89a-423c-a72a-bbc217e76c8d" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/0f8b6195-a271-4a09-bd2a-e277baacd2d6" width="300px" />
+<br/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/4221ba51-4295-44cf-9764-525df390aaa1" width="300px" />
+
 
 
 
