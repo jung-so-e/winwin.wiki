@@ -94,7 +94,6 @@ public class MainController {
 <div markdown="1">
 
 <img src="https://github.com/jung-so-e/winwin/assets/126244834/044390e0-27a7-47ce-ad9b-254531e165db" width="300px"/>
-<img src="https://github.com/jung-so-e/winwin/assets/126244834/2e249fc9-a0d5-40cd-a8f9-9cc3ed0c406f" width="353px"/>
 
 
 </div>
@@ -135,6 +134,68 @@ public class MainController {
         return userId;
     }
 ```
+
+</div>
+</details>
+
+
+<details>
+<summary>UserService.java</summary>
+<div markdown="1">
+
+```java
+    //    아이디 찾기
+    public String findID(UserDto userDto){
+
+        String findUserId = userMapper.findId(userDto);
+
+        return findUserId;
+    }
+
+    //    비밀번호 찾기
+    public String findPw(UserDto userDto){
+
+        String findUserPw = userMapper.findPw(userDto);
+
+        return findUserPw;
+    }
+```
+
+</div>
+</details>
+
+
+<details>
+<summary>UserMapper.xml</summary>
+<div markdown="1">
+
+```sql
+    <!-- 아이디 찾기 -->
+    <select id="findId" resultType="String">
+        SELECT USER_ID
+        FROM WW_USER
+        WHERE USER_NAME = #{userName} AND USER_PHONE_NUMBER = #{userPhoneNumber}
+    </select>
+
+    <!-- 비밀번호 찾기 -->
+    <select id="findPw" resultType="String">
+        SELECT USER_PASSWORD
+        FROM WW_USER
+        WHERE USER_ID = #{userId} AND USER_PHONE_NUMBER = #{userPhoneNumber}
+    </select>
+```
+
+</div>
+</details>
+
+#### 📸 view
+<details>
+<summary>Image</summary>
+<div markdown="1">
+
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/02e8014f-83e1-4670-844f-daa5ac178c28" width="353px"/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/438b9ad8-dee4-4719-8303-18730f8d4c38" width="353px"/>
+
 
 </div>
 </details>
