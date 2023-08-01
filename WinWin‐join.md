@@ -297,11 +297,14 @@ public class MainController {
 <img src="https://github.com/jung-so-e/winwin/assets/126244834/4221ba51-4295-44cf-9764-525df390aaa1" width="300px" />
 
 
+</div>
+</details>
 
+<details>
+<summary>JoinGip</summary>
+![회원가입_1](https://github.com/jung-so-e/winwin/assets/126244834/455aff65-b7f5-41af-ae0e-b95d83a702c4)
 
-
-
-
+<div markdown="1">
 
 
 
