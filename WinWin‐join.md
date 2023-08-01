@@ -302,14 +302,16 @@ public class MainController {
 
 <details>
 <summary>JoinGip</summary>
-![회원가입_1](https://github.com/jung-so-e/winwin/assets/126244834/455aff65-b7f5-41af-ae0e-b95d83a702c4)
-
 <div markdown="1">
 
 
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/8c0d778e-6d11-422a-aca3-7438d19ae95b" width="500px"/>
+<img src="https://github.com/jung-so-e/winwin/assets/126244834/6b1f620a-b867-4dcf-98d0-684529feed5b" width="500px"/>
 
 </div>
 </details>
+
+
 
 ***
 
