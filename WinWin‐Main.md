@@ -74,7 +74,7 @@ public class MainController {
 </details>
 
 <details>
-<summary>Main.js</summary>
+<summary>main.js</summary>
 <div markdown="1">
 
 ```js
