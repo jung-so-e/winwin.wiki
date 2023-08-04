@@ -88,6 +88,53 @@ public class MainController {
 </div>
 </details>
 
+<details>
+<summary>login.js</summary>
+<div markdown="1">
+
+```js
+// 로그인 처리
+$('.login-end').on('click', function (){
+    console.log('login!!!');
+
+    $.ajax({
+        url : '/users/login',
+        type : 'post',
+        data : JSON.stringify({userId : $('#login-id').val() , userPassword: $('#login-password').val()}),
+        contentType : "application/json; charset=utf-8",
+        async : false,
+        success: function (result){
+            $(".modal-container").addClass("none");
+            $('body').css('overflow', 'auto');
+            modalSetUp();
+
+            if(result == 0){
+                alert("잘못된 회원 정보입니다.");
+            }else if(result == 3){
+                alert("영구정지 처리된 회원입니다.");
+            }else{
+                let tmp = window.location.href;
+                window.location.href = tmp;
+            }
+        }
+    })
+    function modalSetUp(){
+        $('.modal-wrap>div').addClass('none');
+        $('.modal-wrap>button').addClass('none');
+        $('.login-box').removeClass('none');
+        $('.login-end').removeClass('none');
+        $('.login-box').removeClass('disappear');
+        $current = $('.login-box');
+        $next = null;
+        $('.form-reset')[0].reset();
+    }
+});
+
+```
+
+</div>
+</details>
+
 #### 📸 view
 <details>
 <summary>Image</summary>
@@ -183,6 +230,139 @@ public class MainController {
         FROM WW_USER
         WHERE USER_ID = #{userId} AND USER_PHONE_NUMBER = #{userPhoneNumber}
     </select>
+```
+
+</div>
+</details>
+
+<details>
+<summary>findIdPw.js</summary>
+<div markdown="1">
+
+```js
+/* 아이디 찾기 */
+
+$('#find-id-certi-btn').on('click', function (){
+
+    let userName = $('#find-id-user-name').val();
+    let phoneNumber = $('#find-id-phone-number').val();
+
+    $.ajax({
+        url: "/userSms/v1/send",
+        type: "post",
+        data: JSON.stringify({phoneNumber : phoneNumber}),
+        contentType: "application/json; charset=utf-8",
+        success: function (result){
+            console.log(result)
+
+            let time = 180;
+            let min = '';
+            let sec = '';
+
+            timeout = setInterval(function (){
+                min = parseInt(time / 60);
+                sec = time % 60;
+                $('.find-id-timer').text(`${min}분 ${sec}초`);
+
+                time--;
+
+                if(time < 0){
+                    clearInterval(timeout);
+                    $('.find-id-timer').text('시간초과');
+                }
+            }, 1000);
+
+        }
+    })
+
+});
+
+$('#find-id-check').on('click', function (){
+    let inputNumber= $('#find-certi-number').val();
+    let userName = $('#find-id-user-name').val();
+    let phoneNumber = $('#find-id-phone-number').val();
+
+    $.ajax({
+        url : '/userSms/v1/findId',
+        type : 'post',
+        data : {authNumber : inputNumber, userName : userName, phoneNumber : phoneNumber},
+        success : function (result){
+            if(result){
+                $('#find-msg').text("인증이 완료되었습니다.");
+                clearInterval(timeout);
+                $('.find-id-timer').text('');
+            }else{
+                $('#find-msg').text("인증번호가 올바르지 않습니다.");
+            }
+
+                $('#result-id').text(result);
+        }
+    });
+});
+
+
+/*================================================================*/
+/* 비밀번호 찾기 */
+
+$('#pind-pw-certi').on('click', function (){
+
+    let userId = $('#find-pw-id').val();
+    let phoneNumber = $('#find-pw-phone-number').val();
+
+    $.ajax({
+        url: "/userSms/v1/send",
+        type: "post",
+        data: JSON.stringify({phoneNumber : phoneNumber}),
+        contentType: "application/json; charset=utf-8",
+        success: function (result){
+            console.log(result)
+
+            let time = 180;
+            let min = '';
+            let sec = '';
+
+            timeout = setInterval(function (){
+                min = parseInt(time / 60);
+                sec = time % 60;
+                $('#find-pw-timer').text(`${min}분 ${sec}초`);
+
+                time--;
+
+                if(time < 0){
+                    clearInterval(timeout);
+                    $('#find-pw-timer').text('시간초과');
+                }
+            }, 1000);
+
+        }
+    })
+
+});
+
+$('#find-pw-check').on('click', function (){
+    let inputNumber= $('#find-certi-number').val();
+    let userId = $('#find-pw-id').val();
+    let phoneNumber = $('#find-pw-phone-number').val();
+
+    $.ajax({
+        url : '/userSms/v1/findPw',
+        type : 'post',
+        data : {authNumber : inputNumber, userId : userId, phoneNumber : phoneNumber},
+        success : function (result){
+            if(result){
+                $('#find-pw-msg').text("인증이 완료되었습니다.");
+                clearInterval(timeout);
+                $('#find-pw-timer').text('');
+            }else {
+                $('#find-pw-msg').text("인증번호가 올바르지 않습니다.");
+            }
+
+            $('#result-pw').text(result);
+        }
+    });
+});
+
+
 ```
 
 </div>
