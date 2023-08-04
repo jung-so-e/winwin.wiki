@@ -300,7 +300,7 @@ public class ChattingService {
 
 
 <details>
-<summary>Message.js</summary>
+<summary>message.js</summary>
 <div markdown="1">
 
 ```js
